@@ -67,4 +67,16 @@ rules:
       - get
       - watch
       - list
+  - apiGroups:
+      - feast.dev
+    resources:
+      - featurestores
+    verbs:
+      - get
+      - list
+      - watch
+      - create
+      - update
+      - patch
+      - delete
 

@@ -17,4 +17,12 @@ rules:
   - auths/status
   verbs:
   - get
+- apiGroups:
+  - feast.dev
+  resources:
+  - featurestores
+  verbs:
+  - get
+  - list
+  - watch
 
